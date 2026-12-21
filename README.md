@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5811F,100:E8341C&height=120&section=header" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5811F,100:E8341C&height=50&section=header" alt="" />
 
 # Aaron Auld
 
@@ -38,4 +38,4 @@ I'm open to full stack roles in New York — Australian citizen, E-3 visa eligib
 
 [LinkedIn](https://linkedin.com/in/aa2000) · aaronauld123@gmail.com
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5811F,100:E8341C&height=120&section=footer&reversal=true" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F5811F,100:E8341C&height=50&section=footer&reversal=true" alt="" />
